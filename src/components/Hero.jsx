@@ -13,10 +13,10 @@ const Hero = () => {
         <div className="hero-content animate-fade-in">
           <h2 className="hero-greeting">Hello, I'm</h2>
           <h1 className="hero-name gradient-text">Aparup Barua</h1>
-          <h3 className="hero-title">Computer Science &amp; Engineering</h3>
+          <h3 className="hero-title">Computer Science &amp; Engineer</h3>
           <p className="hero-description">
             A passionate developer specializing in building exceptional digital experiences.
-            Currently focused on creating modern, scalable web applications using React, Vue, Laravel, and Shopify.
+            Currently focused on creating modern, scalable web applications using React, Vue, Laravel, Wordpress and Shopify.
           </p>
 
           <div className="hero-actions">

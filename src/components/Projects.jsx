@@ -9,7 +9,7 @@ const Projects = () => {
       description:
         "A fully functional e-commerce website built with WooCommerce using the Martfury theme. Includes product management, advanced filtering, cart and checkout system, and optimized performance for a smooth user experience.",
       tags: ["WordPress", "WooCommerce", "Martfury Theme"],
-      links: { github: "#", live: "#" }
+      links: { github: "#", live: "https://demoecommerce.w3xplorers.com/" }
     },
     {
       title: "E-Commerce Platform",
@@ -30,7 +30,7 @@ const Projects = () => {
       description:
         "A custom WordPress theme developed from scratch for a corporate client. Optimized for SEO, performance, and dynamic content management.",
       tags: ["WordPress", "PHP", "JavaScript"],
-      links: { github: "#", live: "#" }
+      links: { github: "#", live: "https://famousshoesbd.com/" }
     },
     {
       title: "Business Website",
