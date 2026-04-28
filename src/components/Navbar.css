@@ -88,3 +88,26 @@
     top: 10px;
   }
 }
+
+@media (max-width: 480px) {
+  .navbar {
+    top: 8px;
+    width: 94%;
+  }
+  .navbar-container {
+    padding: 12px 18px;
+  }
+  .navbar-logo {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .navbar {
+    width: 96%;
+    top: 6px;
+  }
+  .navbar-container {
+    padding: 10px 14px;
+  }
+}

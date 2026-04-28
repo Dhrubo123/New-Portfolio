@@ -203,3 +203,18 @@
     min-height: 400px;
   }
 }
+
+@media (max-width: 400px) {
+  .cv-modal-header {
+    padding: 12px 12px;
+  }
+  .cv-modal-actions {
+    gap: 8px;
+  }
+  .cv-iframe {
+    min-height: 320px;
+  }
+  .cv-modal-footer {
+    padding: 10px 12px;
+  }
+}

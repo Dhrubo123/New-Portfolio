@@ -114,3 +114,25 @@ body {
     font-size: 2rem;
   }
 }
+
+@media (max-width: 480px) {
+  .section {
+    padding: 50px 4%;
+  }
+  .section-title {
+    font-size: 1.75rem;
+  }
+  .btn {
+    padding: 10px 22px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .section {
+    padding: 40px 4%;
+  }
+  .section-title {
+    font-size: 1.5rem;
+  }
+}

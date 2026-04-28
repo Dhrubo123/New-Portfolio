@@ -60,3 +60,35 @@
   color: var(--text-secondary);
   font-size: 0.95rem;
 }
+
+@media (max-width: 768px) {
+  .about-text {
+    padding: 25px;
+    font-size: 1rem;
+  }
+  .about-cards {
+    grid-template-columns: 1fr;
+  }
+  .about-card {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-text {
+    padding: 20px;
+    font-size: 0.95rem;
+  }
+  .about-card {
+    padding: 20px;
+  }
+  .card-title {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .about-text {
+    padding: 15px;
+  }
+}

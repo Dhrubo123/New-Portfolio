@@ -12,6 +12,7 @@
 .hero-content {
   flex: 1;
   max-width: 600px;
+  min-width: 0; /* prevents flex overflow on very small screens */
 }
 
 .hero-greeting {
@@ -127,5 +128,70 @@
   .hero-image-blob {
     width: 300px;
     height: 300px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-section {
+    padding-top: 120px;
+    gap: 30px;
+  }
+
+  .hero-name {
+    font-size: 2.4rem;
+  }
+
+  .hero-title {
+    font-size: 1.25rem;
+  }
+
+  .hero-greeting {
+    font-size: 1.2rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+
+  .hero-image-blob {
+    width: 240px;
+    height: 240px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    padding-top: 110px;
+    padding-bottom: 40px;
+  }
+
+  .hero-name {
+    font-size: 2rem;
+  }
+
+  .hero-title {
+    font-size: 1.1rem;
+  }
+
+  .hero-image-blob {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero-name {
+    font-size: 1.75rem;
+  }
+
+  .hero-image-blob {
+    width: 170px;
+    height: 170px;
   }
 }

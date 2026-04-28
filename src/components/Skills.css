@@ -47,3 +47,27 @@
 .gradient-text-bg {
   background: var(--gradient-text);
 }
+
+@media (max-width: 768px) {
+  .skills-container {
+    padding: 25px;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .skills-container {
+    padding: 20px;
+    gap: 16px;
+  }
+  .skill-name {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .skills-container {
+    padding: 15px;
+  }
+}
