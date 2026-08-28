@@ -3,7 +3,7 @@ import { X, Download, FileText } from 'lucide-react';
 import './CVModal.css';
 
 const CVModal = ({ isOpen, onClose }) => {
-  const cvPath = '/Aparup Barua_Final Cv.pdf';
+  const cvPath = '/Aparup_Barua.pdf';
 
   useEffect(() => {
     if (isOpen) {
